@@ -6,11 +6,11 @@
     "phase": "已执行",
     "publishedAt": "2026-10-31",
     "executedAt": "2026-11-02",
-    "netValue": 18648.72,
-    "weeklyReturnPct": -3.21,
-    "cumulativeReturnPct": -18.22,
-    "spyReturnPct": -1.73,
-    "qqqReturnPct": -7.13,
+    "netValue": 18762.88,
+    "weeklyReturnPct": -2.61,
+    "cumulativeReturnPct": -17.72,
+    "spyReturnPct": -0.91,
+    "qqqReturnPct": -5.46,
     "buys": [
       "SPY"
     ],
@@ -329,43 +329,6 @@
       "DOC",
       "DVA",
       "HST"
-    ],
-    "holds": [],
-    "proofUrl": ""
-  },
-  {
-    "slug": "2026-08-03",
-    "date": "2026-08-03",
-    "title": "2026-08-03：交易执行记录",
-    "phase": "已执行",
-    "publishedAt": "2026-08-01",
-    "executedAt": "2026-08-03",
-    "netValue": 21425.6,
-    "weeklyReturnPct": -0.85,
-    "cumulativeReturnPct": -6.04,
-    "spyReturnPct": -0.09,
-    "qqqReturnPct": -3.02,
-    "buys": [
-      "APA",
-      "DOC",
-      "GRMN",
-      "HPQ",
-      "HST",
-      "NTAP",
-      "NUE",
-      "PYPL",
-      "XYZ"
-    ],
-    "sells": [
-      "CASY",
-      "CSX",
-      "CVS",
-      "MPC",
-      "PSX",
-      "TRGP",
-      "UNH",
-      "URI",
-      "VLO"
     ],
     "holds": [],
     "proofUrl": ""

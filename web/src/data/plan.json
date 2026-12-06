@@ -1,12 +1,12 @@
 {
   "active": true,
   "status": "策略公布",
-  "generatedAt": "2026-11-29",
-  "signalDate": "2026-11-27",
-  "executionDate": "2026-11-30",
+  "generatedAt": "2026-12-06",
+  "signalDate": "2026-12-04",
+  "executionDate": "2026-12-07",
   "mode": "防守中",
-  "nQualified": 113,
-  "portfolioValue": 18444.08,
+  "nQualified": 165,
+  "portfolioValue": 18430.69,
   "buyList": [
     "SPY"
   ],

@@ -6,11 +6,11 @@
     "phase": "已执行",
     "publishedAt": "2026-10-31",
     "executedAt": "2026-11-02",
-    "netValue": 18288.31,
-    "weeklyReturnPct": -5.08,
-    "cumulativeReturnPct": -19.8,
-    "spyReturnPct": -3.31,
-    "qqqReturnPct": -9.11,
+    "netValue": 18309.98,
+    "weeklyReturnPct": -4.96,
+    "cumulativeReturnPct": -19.7,
+    "spyReturnPct": -2.88,
+    "qqqReturnPct": -8.32,
     "buys": [
       "SPY"
     ],
@@ -302,33 +302,6 @@
       "NUE",
       "PYPL",
       "XYZ"
-    ],
-    "holds": [],
-    "proofUrl": ""
-  },
-  {
-    "slug": "2026-08-10",
-    "date": "2026-08-10",
-    "title": "2026-08-10：交易执行记录",
-    "phase": "已执行",
-    "publishedAt": "2026-08-08",
-    "executedAt": "2026-08-10",
-    "netValue": 21564.67,
-    "weeklyReturnPct": 0.65,
-    "cumulativeReturnPct": -5.43,
-    "spyReturnPct": 3.42,
-    "qqqReturnPct": 1.92,
-    "buys": [
-      "CRWD",
-      "DELL",
-      "HPE",
-      "PANW"
-    ],
-    "sells": [
-      "APA",
-      "DOC",
-      "DVA",
-      "HST"
     ],
     "holds": [],
     "proofUrl": ""

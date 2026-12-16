@@ -468,8 +468,8 @@
     "quantity": 6.0,
     "price": 421.07,
     "amount": 2526.45,
-    "realizedPnl": 375.0,
-    "realizedPnlPct": 17.43,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -809,8 +809,8 @@
     "quantity": 2.0,
     "price": 822.84,
     "amount": 1645.68,
-    "realizedPnl": -321.5,
-    "realizedPnlPct": -16.34,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -820,8 +820,8 @@
     "quantity": 1.0,
     "price": 1483.95,
     "amount": 1483.95,
-    "realizedPnl": -222.56,
-    "realizedPnlPct": -13.04,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -831,8 +831,8 @@
     "quantity": 9.0,
     "price": 216.07,
     "amount": 1944.63,
-    "realizedPnl": -109.17,
-    "realizedPnlPct": -5.32,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -985,94 +985,6 @@
     "quantity": 9.0,
     "price": 191.52,
     "amount": 1723.65,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-17",
-    "action": "SELL",
-    "symbol": "XYZ",
-    "quantity": 26.0,
-    "price": 81.63,
-    "amount": 2122.38,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-17",
-    "action": "SELL",
-    "symbol": "PYPL",
-    "quantity": 37.0,
-    "price": 60.82,
-    "amount": 2250.3,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-17",
-    "action": "BUY",
-    "symbol": "MPC",
-    "quantity": 6.0,
-    "price": 358.57,
-    "amount": 2151.42,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-17",
-    "action": "BUY",
-    "symbol": "STX",
-    "quantity": 2.0,
-    "price": 983.59,
-    "amount": 1967.17,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-17",
-    "action": "BUY",
-    "symbol": "SNDK",
-    "quantity": 1.0,
-    "price": 1706.51,
-    "amount": 1706.51,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-17",
-    "action": "BUY",
-    "symbol": "MRVL",
-    "quantity": 9.0,
-    "price": 228.2,
-    "amount": 2053.8,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-17",
-    "action": "SELL",
-    "symbol": "NUE",
-    "quantity": 8.0,
-    "price": 267.0,
-    "amount": 2136.0,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-17",
-    "action": "SELL",
-    "symbol": "GRMN",
-    "quantity": 7.0,
-    "price": 308.5,
-    "amount": 2159.5,
     "realizedPnl": null,
     "realizedPnlPct": null,
     "note": "模型交易"

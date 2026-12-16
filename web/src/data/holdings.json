@@ -3,9 +3,9 @@
     "symbol": "NVDA",
     "name": "NVDA",
     "quantity": 0.0917,
-    "marketValue": 11.37,
+    "marketValue": 11.13,
     "weightPct": 0.06,
-    "unrealizedPnl": 11.37,
+    "unrealizedPnl": 11.12,
     "unrealizedPnlPct": 0,
     "holdingDays": 0
   },
@@ -13,10 +13,10 @@
     "symbol": "SPY",
     "name": "SPY",
     "quantity": 27.0,
-    "marketValue": 18948.33,
+    "marketValue": 18700.74,
     "weightPct": 99.94,
-    "unrealizedPnl": -1558.44,
-    "unrealizedPnlPct": -7.6,
-    "holdingDays": 43
+    "unrealizedPnl": -1806.03,
+    "unrealizedPnlPct": -8.81,
+    "holdingDays": 44
   }
 ]

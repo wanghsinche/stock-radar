@@ -545,8 +545,8 @@
     "quantity": 6.0,
     "price": 385.79,
     "amount": 2314.71,
-    "realizedPnl": 238.38,
-    "realizedPnlPct": 11.48,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -556,8 +556,8 @@
     "quantity": 8.0,
     "price": 255.39,
     "amount": 2043.12,
-    "realizedPnl": 108.16,
-    "realizedPnlPct": 5.59,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -721,8 +721,8 @@
     "quantity": 7.0,
     "price": 282.71,
     "amount": 1978.95,
-    "realizedPnl": -77.91,
-    "realizedPnlPct": -3.79,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -798,8 +798,8 @@
     "quantity": 2.0,
     "price": 932.82,
     "amount": 1865.64,
-    "realizedPnl": 5.88,
-    "realizedPnlPct": 0.32,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -842,8 +842,8 @@
     "quantity": 14.0,
     "price": 135.37,
     "amount": 1895.18,
-    "realizedPnl": -105.14,
-    "realizedPnlPct": -5.26,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
     "note": "模型交易"
   },
   {
@@ -853,138 +853,6 @@
     "quantity": 19.0,
     "price": 110.07,
     "amount": 2091.33,
-    "realizedPnl": 28.88,
-    "realizedPnlPct": 1.4,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "SELL",
-    "symbol": "HPE",
-    "quantity": 40.0,
-    "price": 53.86,
-    "amount": 2154.4,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "BUY",
-    "symbol": "VLO",
-    "quantity": 6.0,
-    "price": 346.06,
-    "amount": 2076.36,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "BUY",
-    "symbol": "PSX",
-    "quantity": 8.0,
-    "price": 241.87,
-    "amount": 1934.97,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "BUY",
-    "symbol": "CRL",
-    "quantity": 7.0,
-    "price": 293.84,
-    "amount": 2056.88,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "BUY",
-    "symbol": "FLEX",
-    "quantity": 19.0,
-    "price": 108.55,
-    "amount": 2062.45,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "SELL",
-    "symbol": "HPQ",
-    "quantity": 78.0,
-    "price": 29.55,
-    "amount": 2305.29,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "BUY",
-    "symbol": "MU",
-    "quantity": 2.0,
-    "price": 929.88,
-    "amount": 1859.76,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "BUY",
-    "symbol": "MRNA",
-    "quantity": 14.0,
-    "price": 142.88,
-    "amount": 2000.32,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "SELL",
-    "symbol": "PANW",
-    "quantity": 5.0,
-    "price": 356.0,
-    "amount": 1780.03,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "SELL",
-    "symbol": "NTAP",
-    "quantity": 12.0,
-    "price": 191.21,
-    "amount": 2294.46,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "SELL",
-    "symbol": "DELL",
-    "quantity": 4.0,
-    "price": 438.74,
-    "amount": 1754.97,
-    "realizedPnl": null,
-    "realizedPnlPct": null,
-    "note": "模型交易"
-  },
-  {
-    "date": "2026-08-24",
-    "action": "SELL",
-    "symbol": "CRWD",
-    "quantity": 9.0,
-    "price": 191.52,
-    "amount": 1723.65,
     "realizedPnl": null,
     "realizedPnlPct": null,
     "note": "模型交易"

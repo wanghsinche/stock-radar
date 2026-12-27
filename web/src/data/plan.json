@@ -1,17 +1,26 @@
 {
   "active": true,
   "status": "策略公布",
-  "generatedAt": "2026-12-20",
-  "signalDate": "2026-12-18",
-  "executionDate": "2026-12-21",
-  "mode": "防守中",
-  "nQualified": 77,
-  "portfolioValue": 18412.28,
+  "generatedAt": "2026-12-27",
+  "signalDate": "2026-12-24",
+  "executionDate": "2026-12-28",
+  "mode": "进攻中",
+  "nQualified": 132,
+  "portfolioValue": 18759.02,
   "buyList": [
-    "SPY"
+    "P",
+    "PTC",
+    "PLTR",
+    "PANW",
+    "HPQ",
+    "PSX",
+    "RVTY",
+    "A",
+    "TMO"
   ],
   "sellList": [
-    "NVDA"
+    "NVDA",
+    "SPY"
   ],
   "holdList": []
 }

@@ -1,22 +1,102 @@
 [
   {
+    "symbol": "PTC",
+    "name": "PTC",
+    "quantity": 10.0,
+    "marketValue": 1979.9,
+    "weightPct": 11.1,
+    "unrealizedPnl": 10.61,
+    "unrealizedPnlPct": 0.54,
+    "holdingDays": 1
+  },
+  {
     "symbol": "NVDA",
     "name": "NVDA",
     "quantity": 0.0917,
-    "marketValue": 12.73,
-    "weightPct": 0.06,
-    "unrealizedPnl": 12.73,
+    "marketValue": 13.0,
+    "weightPct": 0.07,
+    "unrealizedPnl": 13.0,
     "unrealizedPnlPct": 0,
     "holdingDays": 0
   },
   {
-    "symbol": "SPY",
-    "name": "SPY",
-    "quantity": 27.0,
-    "marketValue": 19870.38,
-    "weightPct": 99.94,
-    "unrealizedPnl": -636.39,
-    "unrealizedPnlPct": -3.1,
-    "holdingDays": 56
+    "symbol": "A",
+    "name": "A",
+    "quantity": 11.0,
+    "marketValue": 2036.98,
+    "weightPct": 11.42,
+    "unrealizedPnl": -2.33,
+    "unrealizedPnlPct": -0.11,
+    "holdingDays": 1
+  },
+  {
+    "symbol": "PSX",
+    "name": "PSX",
+    "quantity": 8.0,
+    "marketValue": 2036.0,
+    "weightPct": 11.42,
+    "unrealizedPnl": 10.08,
+    "unrealizedPnlPct": 0.5,
+    "holdingDays": 1
+  },
+  {
+    "symbol": "TMO",
+    "name": "TMO",
+    "quantity": 2.0,
+    "marketValue": 1450.88,
+    "weightPct": 8.13,
+    "unrealizedPnl": -4.03,
+    "unrealizedPnlPct": -0.28,
+    "holdingDays": 1
+  },
+  {
+    "symbol": "P",
+    "name": "P",
+    "quantity": 15.0,
+    "marketValue": 2033.25,
+    "weightPct": 11.4,
+    "unrealizedPnl": -45.15,
+    "unrealizedPnlPct": -2.17,
+    "holdingDays": 1
+  },
+  {
+    "symbol": "PANW",
+    "name": "PANW",
+    "quantity": 4.0,
+    "marketValue": 2018.0,
+    "weightPct": 11.31,
+    "unrealizedPnl": 13.61,
+    "unrealizedPnlPct": 0.68,
+    "holdingDays": 1
+  },
+  {
+    "symbol": "RVTY",
+    "name": "RVTY",
+    "quantity": 13.0,
+    "marketValue": 2061.28,
+    "weightPct": 11.56,
+    "unrealizedPnl": -5.67,
+    "unrealizedPnlPct": -0.27,
+    "holdingDays": 1
+  },
+  {
+    "symbol": "PLTR",
+    "name": "PLTR",
+    "quantity": 10.0,
+    "marketValue": 2068.8,
+    "weightPct": 11.6,
+    "unrealizedPnl": 13.8,
+    "unrealizedPnlPct": 0.67,
+    "holdingDays": 1
+  },
+  {
+    "symbol": "HPQ",
+    "name": "HPQ",
+    "quantity": 65.0,
+    "marketValue": 2137.2,
+    "weightPct": 11.98,
+    "unrealizedPnl": -6.25,
+    "unrealizedPnlPct": -0.29,
+    "holdingDays": 1
   }
 ]

@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "P",
+    "quantity": 15.0,
+    "price": 138.56,
+    "amount": 2078.4,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "TMO",
+    "quantity": 2.0,
+    "price": 727.45,
+    "amount": 1454.91,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "A",
+    "quantity": 11.0,
+    "price": 185.39,
+    "amount": 2039.31,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "RVTY",
+    "quantity": 13.0,
+    "price": 159.0,
+    "amount": 2066.95,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "PSX",
+    "quantity": 8.0,
+    "price": 253.24,
+    "amount": 2025.92,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "HPQ",
+    "quantity": 65.0,
+    "price": 32.98,
+    "amount": 2143.45,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "PANW",
+    "quantity": 4.0,
+    "price": 501.1,
+    "amount": 2004.39,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "PLTR",
+    "quantity": 10.0,
+    "price": 205.5,
+    "amount": 2055.0,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "BUY",
+    "symbol": "PTC",
+    "quantity": 10.0,
+    "price": 196.93,
+    "amount": 1969.29,
+    "realizedPnl": null,
+    "realizedPnlPct": null,
+    "note": "模型交易"
+  },
+  {
+    "date": "2026-12-28",
+    "action": "SELL",
+    "symbol": "SPY",
+    "quantity": 27.0,
+    "price": 737.32,
+    "amount": 19907.51,
+    "realizedPnl": -599.13,
+    "realizedPnlPct": -2.92,
+    "note": "模型交易"
+  },
+  {
     "date": "2026-11-02",
     "action": "BUY",
     "symbol": "SPY",
